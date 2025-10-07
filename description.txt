@@ -1,0 +1,22 @@
+on veut organiser notre usine.
+Pour l'instant on dispose de 3 catégories de données :
+
+* Pieces mecaniques :
+    date de conception
+    stock à la date T
+    categorie : aviation, maritime, terrestre*
+    Habilitation nécéssaire pour y avoir acces : 1,2,3
+
+
+* Personnel : 
+    Identité : Nom, prénom, numéroId
+    Age
+    Anciéneté
+    Habilitation : 1,2,3
+    Sercice : supervision, assemblage, direction, logistique
+
+* Service :
+    Nom
+    Nombre de Personnel
+    Habilitation
+    Chef de Service
